@@ -1,0 +1,21 @@
+.rewiews {
+}
+.rewiews-title {
+}
+.rewiews-list {
+}
+.rewiews-item {
+  background: #fff;
+}
+.rewiews-avatar {
+}
+.rewiews-author {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.33;
+  text-align: center;
+}
+.rewiews-text {
+  text-align: center;
+  color: rgba(17, 17, 17, 0.7);
+}

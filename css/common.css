@@ -1,0 +1,92 @@
+/*Global styles*/
+body {
+  font-family: Montserrat, sans-serif;
+  font-size: 14px;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  color: #111;
+  background-color: #fafafa;
+}
+
+ol,
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Base styles*/
+.section {
+}
+.section-title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.accent {
+  color: #fd9222;
+}
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.11;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.logo-icon {
+}
+.socials {
+}
+.socials-item {
+}
+.socials-link {
+}
+.social-icon {
+}
+
+/*Button*/
+.btn {
+  font-weight: 600;
+  background-color: transparent;
+  border: none;
+}
+.btn-field {
+  color: #fff;
+  background: #fd9222;
+}
+.btn-field:hover,
+.btn-field:focus {
+  background-color: rgba(253, 146, 34, 0.1);
+  color: #fd9222;
+}
+.btn-outline {
+}
+.primary {
+  color: #fff;
+}
+.primary:hover,
+.primary:focus {
+  color: #fd9222;
+}
+.secondary {
+  color: #111;
+}
+.secondary:hover,
+.secondary:focus {
+  background: #fd9222;
+  color: #fff;
+}
